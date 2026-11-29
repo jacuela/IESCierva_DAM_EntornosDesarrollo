@@ -10,5 +10,16 @@ Navegabilidad:
 - Desde el vehículo podemos acceder a sus reparaciones y viceversa.
 - En cada reparación podremos acceder al mecánico.
 
-![](img_soluciones/Ejer01.png)
+![ejer01](img_soluciones/Ejer01.png)
+
+
+## Ejercicio02 - Academia
+Una academia quiere gestionar sus cursos. De cada curso se guarda el código, el nombre y el precio. Cada curso lo imparte un único profesor, que puede impartir varios cursos. Los alumnos se matriculan en cursos y por cada matrícula se guarda la fecha y si está pagada. De profesores y alumnos se guarda DNI y nombre; de los profesores también la especialidad.
+
+Navegabilidad:
+- Desde un curso debemos saber el profesor el profesor del mismo. Tambien podemos ver la lista de cursos que imparte un profesor desde el mismo profesor.
+- Un alumno no tiene que guardar los cursos en los que está matricula. Es la academia la que tiene la lista de matriculas.
+
+![ejer02](img_soluciones/Ejer02.png)
+
 
