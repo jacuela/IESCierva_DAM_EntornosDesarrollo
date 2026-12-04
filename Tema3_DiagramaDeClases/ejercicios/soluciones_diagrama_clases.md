@@ -23,3 +23,22 @@ Navegabilidad:
 ![ejer02](img_soluciones/Ejer02.png)
 
 
+## Ejercicio03 - Tienda online
+Una tienda online registra clientes (email y nombre) con una o varias direcciones de envío (calle, cp y ciudad), que no tienen sentido sin el cliente. Los clientes realizan pedidos. 
+
+Cada pedido tiene número, fecha, un estado (pendiente, pagado, enviado, entregado o cancelado) y un total que se calcula a partir de sus líneas. Cada línea se compone de un producto y la cantidad del mismo, el precio unitario que se saca del producto y el importe de la línea (que es calculado a partir de las unidades y el precio unitario). 
+
+Los de los productos guardaremos el nombre, precio y stock que queda en los almacenes.
+
+Los productos pertenecen a una categoría, y las categorías pueden tener subcategorías. De las categorias guardamos el nombre. 
+
+Un pedido se paga una sola vez, con tarjeta (guardaremos el numero de tarjeta) o con PayPal(guardaremos la cuenta de Paypal); de todo pago se guarda el importe y la fecha.
+
+Métodos:
+- Para crear una nueva dirección, llamaremos al método registrarse()
+- En el pedido, tendremos un método para procesar el pago y para imprimir el pedido. 
+- Tendremos un método para calcular el subtotal de cada línea.
+- Podemos incrementar y decrementar el stock, ademas que comprobar si hay stock disponible para las cantidades de producto indicadas.
+- El pago tendrá un método genérico llamado procesar(). Es un método abstracto que se terminará de implementar según se pague con tarjeta o con PayPal.
+
+![alt text](img_soluciones/Ejer03.png)

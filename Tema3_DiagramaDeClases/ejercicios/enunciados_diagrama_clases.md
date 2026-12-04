@@ -40,7 +40,7 @@ Un pedido se paga una sola vez, con tarjeta (guardaremos el numero de tarjeta) o
 
 Métodos:
 - Para crear una nueva dirección, llamaremos al método registrarse()
-- En el pedido, tendremos un método para procesar le pago y para imprmir el pedido
+- En el pedido, tendremos un método para procesar el pago y para imprimir el pedido. 
 - Tendremos un método para calcular el subtotal de cada línea.
 - Podemos incrementar y decrementar el stock, ademas que comprobar si hay stock disponible para las cantidades de producto indicadas.
 - El pago tendrá un método genérico llamado procesar(). Es un método abstracto que se terminará de implementar según se pague con tarjeta o con PayPal.
