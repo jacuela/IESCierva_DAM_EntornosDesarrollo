@@ -66,3 +66,25 @@ Otros métodos:
 - A los pacientes se les puede dar cita con un médico y se les puede hacer un ingreso.
 - Los ingresos podemos finalizarlos.
 - Como se ha dicho, tanto ingresos como citas podremos calcular el importe.  
+
+## Ejercicio05 - Obtener el código
+En IntelliJ, crea el código de las clases para el diagrama de clases del Ejercicio1
+
+![alt text](img_soluciones/Ejer01.png)
+
+
+## Ejercicio06 - Ingenieria inversa
+Dado el siguiente código, obtén el diagrama de clases.
+
+![alt text](img_soluciones/Ejer05_codigo.png)
+
+
+## Ejercicio07 - MyPapeo
+MyPapeo.com es una web de comida a domicilio. Los clientes (email, nombre y teléfono) seleccionan un restaurante (nombre, dirección y cuenta bancaria) y crean un pedido. Cada restaurante ofrece una carta formada por platos (nombre, precio y descripción) y menús (nombre y precio), y cada menú agrupa varios platos de la carta. Un pedido se compone de líneas, cada una con un plato o un menú, la cantidad y el precio; el total del pedido se calcula a partir de sus líneas. Al configurar el envío se indica la dirección de entrega y el método de pago (PayPal, VISA o Mastercard). El cobro se hace a través de una pasarela de pago externa y después el pedido se envía al restaurante. Al día siguiente se pide al cliente una crítica del pedido (puntuación, texto y fecha), que es opcional.
+
+
+## Ejercicio08 - Obtener el código
+En IntelliJ, crea el código de las clases para el siguiente diagrama de clases:
+
+![alt text](img_soluciones/Ejer08.png)
+
