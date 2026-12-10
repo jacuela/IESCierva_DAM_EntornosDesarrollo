@@ -61,7 +61,8 @@ Tanto las citas como los ingresos se facturan y deben poder calcular su importe,
 
 
 Otros métodos:
+- Podemos añadir habitaciones a una planta.
 - Podemos dar de alta personas en el hospital, ya sean médicos que van a trabajar o pacientes.
 - A los pacientes se les puede dar cita con un médico y se les puede hacer un ingreso.
 - Los ingresos podemos finalizarlos.
-- Como se ha dicho, tanto ingresos como citas podremos calcular el importe. 
+- Como se ha dicho, tanto ingresos como citas podremos calcular el importe.  
