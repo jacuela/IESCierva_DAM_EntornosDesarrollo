@@ -76,7 +76,7 @@ En IntelliJ, crea el código de las clases para el diagrama de clases del Ejerci
 ## Ejercicio06 - Ingenieria inversa
 Dado el siguiente código, obtén el diagrama de clases.
 
-![alt text](img_soluciones/Ejer05_codigo.png)
+![alt text](img_soluciones/Ejer06_codigo.png)
 
 
 ## Ejercicio07 - MyPapeo
