@@ -42,3 +42,29 @@ Métodos:
 - El pago tendrá un método genérico llamado procesar(). Es un método abstracto que se terminará de implementar según se pague con tarjeta o con PayPal.
 
 ![alt text](img_soluciones/Ejer03.png)
+
+
+## Ejercicio04 - Hospital
+Queremos hacer el diagrama de clases de un hospital. El nombre es Hospital del Rosario, en Albacete. Tiene ademas del nombre y localidad, un código de hospital que es el H1111. Un hospital se organiza en plantas, y cada planta en habitaciones con un número y si esta o no ocupada la habitación. 
+
+Como es lógico, en el hospital hay ingresadas personas (en una habitación concreta de una planta concreta) y también trabajan médicos.
+
+El hospital guarda una lista de todas las personas que estan vinculadas con el mismo. De todas las personas se guarda DNI, nombre y fecha de nacimiento, y se quiere conocer su edad (es calculada por medio de la fecha de nacimiento). Las personas pueden ser solamente dos cosas: o médicos (número de colegiado y especialidad, que es una de una lista entre PEDIATRIA, CARDIOLOGIA, SEXOLOGIA, OFTALMOLOGIA, ...) o pacientes (número de historia y sus alergias y si está o no ingresado). Algunos médicos supervisan a otros. 
+
+Los pacientes piden citas con un médico, con fecha, hora y motivo. 
+
+Cuando un paciente ingresa se registra el ingreso en una habitación, con fecha de entrada. También tendremos la fecha de alta, cuando el médico se la de. Además, tendremos un método para actualizar el estado del paciente. 
+
+Tanto las citas como los ingresos se facturan y deben poder calcular su importe, por medio de un método llamado calcularImporte(). Este método pertenece a la interfaz Facturable.
+
+
+Otros métodos:
+- Podemos añadir habitaciones a una planta.
+- Podemos dar de alta personas en el hospital, ya sean médicos que van a trabajar o pacientes.
+- A los pacientes se les puede dar cita con un médico y se les puede hacer un ingreso.
+- Los ingresos podemos finalizarlos.
+- Como se ha dicho, tanto ingresos como citas podremos calcular el importe. 
+ 
+
+
+![alt text](img_soluciones/Ejer04.png)
